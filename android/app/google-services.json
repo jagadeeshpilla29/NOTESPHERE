@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "754459635165",
+    "project_id": "notesphere-8a587",
+    "storage_bucket": "notesphere-8a587.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:754459635165:android:245f6c72153af901ca1a34",
+        "android_client_info": {
+          "package_name": "com.appcrew.notesphere"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlNWspo6ym2VbSzWsuZj4dZlbMFZJplQ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
